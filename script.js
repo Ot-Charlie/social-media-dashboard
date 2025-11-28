@@ -11,14 +11,14 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   }
 
-  // 1. Initial Load: Check if a preference is saved (Optional, but recommended)
+  //  Initial Load: Check if a preference is saved (Optional, but recommended)
   const savedMode = localStorage.getItem('theme');
   if (savedMode === 'dark') {
     toggle.checked = true; // Set the toggle button state
     setMode(true);        // Apply the dark mode class
   }
 
-  // 2. Event Listener: Toggle the class when the button changes
+  //  Event Listener: Toggle the class when the button changes
   toggle.addEventListener('change', function() {
     const isChecked = this.checked;
     setMode(isChecked);

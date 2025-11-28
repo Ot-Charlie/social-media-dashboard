@@ -80,10 +80,10 @@ h1{
 .slider{
   border-radius: 34px;
 }
+.slider:hover,
 input:checked + .slider { /* Styling when the checkbox is CHECKED (ON state) */
   background-image: linear-gradient(to right, hsl(210, 79%, 56%), hsl(146, 68%, 55%)); /* On state color */
 }
-
 input:checked + .slider:before {
   transform: translateX(-33px); /* Moves the circle to the left */
 background-color: hsl(230, 17%, 14%);
@@ -246,3 +246,26 @@ color: hsl(163, 72%, 41%);
     text-align: center;
 color:var(--text-color) }
     .attribution a { color: hsl(228, 45%, 44%); }
+    @media (min-width: 1020px){
+        header{
+            display: flex;
+            justify-content: space-between;
+          
+        }
+       .button-container{
+        justify-content: center;
+        border-top: none;
+        gap: 20px;
+    }
+    .first-section,
+    .second-section,
+    .third-section{
+        display: flex;
+        justify-content: space-between;
+    } 
+    .first-section article,
+    .second-section article,
+    .third-section article{
+        width: 23.5%;
+    }
+    }
